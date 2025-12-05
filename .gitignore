@@ -1,0 +1,8 @@
+# Ignore environment files
+*.env
+remedyRX latest/.env
+
+# Node and build artifacts
+node_modules/
+dist/
+.DS_Store
