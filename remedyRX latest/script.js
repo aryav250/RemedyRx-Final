@@ -1193,7 +1193,7 @@ function sendMessage() {
         chatbotMessages.appendChild(typingIndicator);
         chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
         
-        // Send to backend API for processing
+        // Send to backend for preset remedies
         fetch('/api/symptoms/remedy', {
             method: 'POST',
             headers: {
@@ -1202,21 +1202,30 @@ function sendMessage() {
             body: JSON.stringify({ symptom: message })
         })
         .then(response => {
-            // Remove typing indicator
-            typingIndicator.remove();
-            
             if (!response.ok) {
                 throw new Error(`HTTP error! status: ${response.status}`);
             }
             return response.json();
         })
         .then(data => {
-            addMessageToChat(data.remedy, 'bot');
+            // Remove typing indicator before adding response
+            if (typingIndicator && typingIndicator.parentNode) {
+                typingIndicator.remove();
+            }
+            
+            // Check if we have a valid remedy in the response
+            if (data && data.remedy) {
+                addMessageToChat(data.remedy, 'bot');
+            } else {
+                addMessageToChat("I couldn't find specific information about that. Please try describing your symptoms differently.", 'bot');
+            }
         })
         .catch(error => {
             console.error('Error:', error);
-            // Remove typing indicator
-            typingIndicator.remove();
+            // Remove typing indicator in case of error
+            if (typingIndicator && typingIndicator.parentNode) {
+                typingIndicator.remove();
+            }
             addMessageToChat("Sorry, I'm having trouble processing your request. Please try again.", 'bot');
         });
     }

@@ -285,6 +285,511 @@ const remedyDatabase = {
     prevention: ['Healthy diet', 'Regular exercise', 'Maintain healthy weight', 'Stress management', 'Limit salt'],
     whenToSeeDoctor: 'Regular monitoring required'
   },
+  obesity: {
+    description: 'Excessive body fat accumulation',
+    causes: ['Poor diet', 'Lack of exercise', 'Genetics', 'Hormonal issues'],
+    remedies: [
+      '🍋 Warm lemon water with honey on empty stomach',
+      '🌿 Triphala powder - 1 tsp before bed',
+      '🍵 Green tea 2-3 times daily',
+      '🧄 Garlic with warm water in morning',
+      '🌿 Ginger tea before meals',
+      '🥗 High fiber diet - vegetables, whole grains',
+      '🏃 Regular exercise - 45 min daily',
+      '💧 Drink 8-10 glasses of water',
+      '🍽️ Portion control and mindful eating',
+      '😴 Get 7-8 hours of quality sleep',
+      '🚫 Avoid processed foods and sugary drinks'
+    ],
+    prevention: ['Balanced diet', 'Regular exercise', 'Adequate sleep', 'Stress management'],
+    whenToSeeDoctor: 'If BMI is over 30 or health complications arise'
+  },
+  thyroid: {
+    description: 'Thyroid gland disorder affecting metabolism',
+    causes: ['Autoimmune conditions', 'Iodine deficiency', 'Genetics', 'Stress'],
+    remedies: [
+      '🥩 Coconut oil - 1 tbsp daily',
+      '🧄 Garlic - 2-3 cloves daily',
+      '🌿 Ashwagandha powder for thyroid balance',
+      '🐟 Include iodine-rich foods - fish, seaweed',
+      '🌰 Brazil nuts - selenium source',
+      '🌿 Guggul supplement',
+      '🥗 Avoid goitrogenic foods if hypothyroid',
+      '🧘 Yoga and pranayama',
+      '💊 Take prescribed thyroid medication',
+      '🩺 Regular thyroid level monitoring'
+    ],
+    prevention: ['Balanced diet', 'Stress management', 'Regular check-ups', 'Adequate iodine intake'],
+    whenToSeeDoctor: 'Regular monitoring required for thyroid management'
+  },
+  anemia: {
+    description: 'Low red blood cell count or hemoglobin',
+    causes: ['Iron deficiency', 'Vitamin B12 deficiency', 'Blood loss', 'Chronic disease'],
+    remedies: [
+      '🍎 Pomegranate juice daily',
+      '🥬 Spinach and green leafy vegetables',
+      '🍇 Raisins and dates - soak overnight',
+      '🥜 Beetroot juice with honey',
+      '🌿 Amla (Indian gooseberry) juice',
+      '🍖 Iron-rich foods - meat, beans, lentils',
+      '🍊 Vitamin C foods to enhance iron absorption',
+      '🌿 Fenugreek seeds - soak and eat',
+      '🥛 Avoid tea/coffee with meals',
+      '💊 Iron supplements as prescribed'
+    ],
+    prevention: ['Iron-rich diet', 'Vitamin B12 intake', 'Regular blood tests', 'Treat underlying causes'],
+    whenToSeeDoctor: 'If experiencing severe fatigue, weakness, or dizziness'
+  },
+  gastritis: {
+    description: 'Inflammation of stomach lining',
+    causes: ['H. pylori infection', 'Excessive alcohol', 'NSAIDs', 'Stress'],
+    remedies: [
+      '🥩 Coconut water - natural antacid',
+      '🌿 Aloe vera juice in morning',
+      '🍯 Honey with warm water',
+      '🌿 Chamomile tea - soothes stomach',
+      '🌿 Licorice (mulethi) tea',
+      '🧄 Ginger tea for inflammation',
+      '🍌 Bananas - protective for stomach lining',
+      '🥔 Potato juice on empty stomach',
+      '🍚 Bland diet - rice, khichdi',
+      '🚫 Avoid spicy, acidic, and fried foods'
+    ],
+    prevention: ['Avoid trigger foods', 'Limit alcohol', 'Manage stress', 'Avoid NSAIDs'],
+    whenToSeeDoctor: 'If symptoms persist or severe abdominal pain'
+  },
+  eczema: {
+    description: 'Inflammatory skin condition causing itchy rashes',
+    causes: ['Genetics', 'Allergens', 'Dry skin', 'Immune system dysfunction'],
+    remedies: [
+      '🥩 Coconut oil - apply on affected areas',
+      '🌿 Neem paste - antibacterial properties',
+      '🌿 Aloe vera gel - soothing effect',
+      '🌿 Turmeric paste with water',
+      '🍯 Honey and cinnamon paste',
+      '🛁 Oatmeal bath for itching relief',
+      '💧 Keep skin moisturized',
+      '🧴 Use mild, fragrance-free products',
+      '🥗 Anti-inflammatory diet',
+      '🚫 Avoid triggers and allergens'
+    ],
+    prevention: ['Moisturize regularly', 'Avoid harsh soaps', 'Identify triggers', 'Manage stress'],
+    whenToSeeDoctor: 'If infection develops or severe symptoms'
+  },
+  bronchitis: {
+    description: 'Inflammation of bronchial tubes',
+    causes: ['Viral infections', 'Smoking', 'Air pollution', 'Bacterial infections'],
+    remedies: [
+      '🌿 Ginger tea with honey',
+      '🌿 Tulsi leaves - 5-7 boiled in water',
+      '🧄 Garlic and honey mixture',
+      '🌿 Turmeric milk before bed',
+      '🧂 Steam inhalation with eucalyptus oil',
+      '🍯 Honey with warm water',
+      '🧂 Gargle with salt water',
+      '💧 Stay well hydrated',
+      '😴 Get adequate rest',
+      '🚭 Avoid smoking and pollutants'
+    ],
+    prevention: ['Avoid smoking', 'Stay away from pollutants', 'Wash hands regularly', 'Get vaccinated'],
+    whenToSeeDoctor: 'If breathing difficulty, high fever, or persistent symptoms'
+  },
+  sinusitis: {
+    description: 'Inflammation of sinuses',
+    causes: ['Viral infections', 'Allergies', 'Nasal polyps', 'Deviated septum'],
+    remedies: [
+      '🧂 Steam inhalation with eucalyptus oil',
+      '🧂 Saline nasal rinse',
+      '🌿 Ginger tea with honey',
+      '🧄 Garlic - natural antibiotic',
+      '🌿 Turmeric milk for inflammation',
+      '♨️ Warm compress on face',
+      '🌶️ Spicy foods to clear sinuses',
+      '💧 Stay hydrated',
+      '😴 Sleep with head elevated',
+      '🚫 Avoid allergens and irritants'
+    ],
+    prevention: ['Avoid allergens', 'Stay hydrated', 'Use humidifier', 'Good hygiene'],
+    whenToSeeDoctor: 'If symptoms last more than 10 days or severe pain'
+  },
+  uti: {
+    description: 'Urinary tract infection',
+    causes: ['Bacteria', 'Poor hygiene', 'Dehydration', 'Holding urine too long'],
+    remedies: [
+      '💧 Drink plenty of water - 8-10 glasses',
+      '🍋 Cranberry juice - prevents bacteria adhesion',
+      '🥩 Coconut water - natural diuretic',
+      '🧄 Garlic - antibacterial properties',
+      '🌿 Coriander water - boil seeds, drink',
+      '🍌 Banana for potassium',
+      '🧃 Barley water',
+      '🚻 Good personal hygiene',
+      '🚽 Urinate frequently, don\'t hold',
+      '💊 Take prescribed antibiotics'
+    ],
+    prevention: ['Stay hydrated', 'Good hygiene', 'Urinate after intercourse', 'Wear breathable underwear'],
+    whenToSeeDoctor: 'If fever, blood in urine, or severe pain'
+  },
+  psoriasis: {
+    description: 'Autoimmune skin condition with scaly patches',
+    causes: ['Genetics', 'Immune system', 'Stress', 'Infections'],
+    remedies: [
+      '🌿 Turmeric paste on affected areas',
+      '🌿 Aloe vera gel application',
+      '🥩 Coconut oil massage',
+      '🌿 Neem oil or neem bath',
+      '🧂 Dead sea salt bath',
+      '🍯 Honey and oatmeal paste',
+      '☀️ Moderate sun exposure',
+      '🧘 Stress reduction techniques',
+      '🥗 Anti-inflammatory diet',
+      '🚫 Avoid triggers - alcohol, smoking'
+    ],
+    prevention: ['Manage stress', 'Moisturize skin', 'Avoid triggers', 'Healthy diet'],
+    whenToSeeDoctor: 'For proper diagnosis and treatment plan'
+  },
+  gout: {
+    description: 'Arthritis caused by uric acid buildup',
+    causes: ['High purine diet', 'Genetics', 'Obesity', 'Alcohol'],
+    remedies: [
+      '🍒 Cherry juice - reduces uric acid',
+      '🍋 Lemon water daily',
+      '🧄 Garlic - anti-inflammatory',
+      '🌿 Ginger tea',
+      '🍎 Apple cider vinegar with water',
+      '💧 Drink plenty of water',
+      '❄️ Cold compress on affected joint',
+      '🚫 Avoid red meat, organ meats, seafood',
+      '🚫 Limit alcohol',
+      '💊 Take prescribed medications'
+    ],
+    prevention: ['Low purine diet', 'Stay hydrated', 'Maintain healthy weight', 'Limit alcohol'],
+    whenToSeeDoctor: 'During acute attacks or for management plan'
+  },
+  kidneystone: {
+    description: 'Hard deposits in kidneys',
+    causes: ['Dehydration', 'High sodium diet', 'Obesity', 'Family history'],
+    remedies: [
+      '💧 Drink 10-12 glasses of water daily',
+      '🍋 Lemon juice with water',
+      '🌿 Basil (tulsi) juice',
+      '🍎 Apple cider vinegar',
+      '🥩 Coconut water',
+      '🍉 Watermelon juice',
+      '🌿 Pomegranate juice',
+      '🌰 Kidney bean broth',
+      '🚫 Reduce salt and animal protein',
+      '💊 Follow prescribed treatment'
+    ],
+    prevention: ['Stay hydrated', 'Reduce sodium', 'Limit oxalate foods', 'Maintain healthy weight'],
+    whenToSeeDoctor: 'Severe pain, blood in urine, fever, or vomiting'
+  },
+  varicoseveins: {
+    description: 'Enlarged, twisted veins',
+    causes: ['Age', 'Pregnancy', 'Obesity', 'Prolonged standing'],
+    remedies: [
+      '🧄 Garlic - improves circulation',
+      '🌶️ Cayenne pepper in food',
+      '🌿 Ginger tea',
+      '🥩 Coconut oil massage',
+      '🦵 Elevate legs regularly',
+      '🧦 Compression stockings',
+      '🚶 Regular walking and exercise',
+      '🧘 Yoga poses to improve circulation',
+      '🚫 Avoid prolonged standing/sitting',
+      '⚖️ Maintain healthy weight'
+    ],
+    prevention: ['Regular exercise', 'Maintain healthy weight', 'Avoid prolonged standing', 'Elevate legs'],
+    whenToSeeDoctor: 'If pain, swelling, or skin changes occur'
+  },
+  osteoporosis: {
+    description: 'Weak and brittle bones',
+    causes: ['Age', 'Hormonal changes', 'Calcium deficiency', 'Lack of exercise'],
+    remedies: [
+      '🥛 Calcium-rich foods - milk, yogurt, cheese',
+      '☀️ Vitamin D - sunlight exposure',
+      '🥬 Green leafy vegetables',
+      '🐟 Fatty fish for vitamin D',
+      '🌰 Almonds and sesame seeds',
+      '🏋️ Weight-bearing exercises',
+      '🚶 Walking and jogging',
+      '🧘 Yoga for bone strength',
+      '🚭 Avoid smoking and excessive alcohol',
+      '💊 Calcium and vitamin D supplements'
+    ],
+    prevention: ['Calcium and vitamin D intake', 'Regular exercise', 'Avoid smoking', 'Limit alcohol'],
+    whenToSeeDoctor: 'For bone density testing and treatment'
+  },
+  menopause: {
+    description: 'End of menstrual cycles',
+    causes: ['Natural aging', 'Hormonal changes', 'Ovary removal', 'Chemotherapy'],
+    remedies: [
+      '🌿 Shatavari powder - hormonal balance',
+      '🌿 Ashwagandha for stress and hormones',
+      '🌿 Black cohosh supplement',
+      '🥜 Flaxseeds - natural estrogen',
+      '🌿 Red clover tea',
+      '🥗 Balanced diet with soy products',
+      '🏃 Regular exercise',
+      '🧘 Yoga and meditation',
+      '😴 Maintain sleep routine',
+      '💧 Stay hydrated'
+    ],
+    prevention: ['Healthy lifestyle', 'Regular exercise', 'Balanced diet', 'Stress management'],
+    whenToSeeDoctor: 'For severe symptoms or hormone therapy'
+  },
+  pcos: {
+    description: 'Polycystic ovary syndrome - hormonal disorder',
+    causes: ['Insulin resistance', 'Genetics', 'Inflammation', 'Hormonal imbalance'],
+    remedies: [
+      '🌿 Fenugreek seeds - soak overnight',
+      '🌿 Cinnamon powder in warm water',
+      '🍵 Spearmint tea twice daily',
+      '🌿 Shatavari powder',
+      '🌿 Ashwagandha for hormone balance',
+      '🥗 Low glycemic index diet',
+      '⚖️ Maintain healthy weight',
+      '🏃 Regular exercise - 30 min daily',
+      '🧘 Stress management',
+      '💊 Follow prescribed medications'
+    ],
+    prevention: ['Healthy weight', 'Regular exercise', 'Balanced diet', 'Stress management'],
+    whenToSeeDoctor: 'For diagnosis and ongoing management'
+  },
+  ibs: {
+    description: 'Irritable bowel syndrome',
+    causes: ['Stress', 'Food sensitivities', 'Gut bacteria imbalance', 'Hormones'],
+    remedies: [
+      '🌿 Peppermint tea - soothes digestive tract',
+      '🌿 Ginger tea',
+      '🌿 Fennel seeds after meals',
+      '🌿 Chamomile tea',
+      '🍚 FODMAP diet',
+      '🥗 High fiber foods gradually',
+      '💧 Stay hydrated',
+      '🧘 Stress reduction techniques',
+      '😴 Regular sleep schedule',
+      '📝 Keep food diary to identify triggers'
+    ],
+    prevention: ['Avoid trigger foods', 'Manage stress', 'Regular meals', 'Exercise regularly'],
+    whenToSeeDoctor: 'If symptoms significantly impact daily life'
+  },
+  hairloss: {
+    description: 'Excessive hair fall or baldness',
+    causes: ['Genetics', 'Hormonal changes', 'Stress', 'Nutritional deficiency'],
+    remedies: [
+      '🥩 Coconut oil massage - warm oil, leave overnight',
+      '🌿 Curry leaves and coconut oil',
+      '🧅 Onion juice on scalp',
+      '🌿 Aloe vera gel on scalp',
+      '🥚 Egg mask for protein',
+      '🌿 Fenugreek paste',
+      '🧄 Garlic oil massage',
+      '🌿 Amla (Indian gooseberry) powder',
+      '🥗 Protein-rich diet',
+      '💊 Biotin and iron supplements if deficient'
+    ],
+    prevention: ['Gentle hair care', 'Balanced diet', 'Manage stress', 'Avoid harsh chemicals'],
+    whenToSeeDoctor: 'If sudden or severe hair loss'
+  },
+  dandruff: {
+    description: 'Flaky scalp condition',
+    causes: ['Dry skin', 'Fungal infection', 'Product buildup', 'Seborrheic dermatitis'],
+    remedies: [
+      '🌿 Neem leaves paste on scalp',
+      '🥩 Coconut oil with lemon juice',
+      '🍵 Tea tree oil (diluted) massage',
+      '🌿 Aloe vera gel application',
+      '🧂 Apple cider vinegar rinse',
+      '🥚 Egg yolk and lemon mask',
+      '🌿 Fenugreek paste',
+      '🧄 Garlic and honey paste',
+      '🧴 Anti-dandruff shampoo',
+      '💧 Stay hydrated'
+    ],
+    prevention: ['Regular hair washing', 'Avoid harsh products', 'Manage stress', 'Balanced diet'],
+    whenToSeeDoctor: 'If dandruff persists despite treatment'
+  },
+  tonsillitis: {
+    description: 'Inflammation of tonsils',
+    causes: ['Viral infection', 'Bacterial infection', 'Strep throat'],
+    remedies: [
+      '🧂 Gargle with warm salt water',
+      '🍯 Honey with warm water',
+      '🌿 Turmeric milk before bed',
+      '🌿 Ginger and honey tea',
+      '🍋 Lemon and honey in warm water',
+      '🧄 Garlic - natural antibiotic',
+      '🧊 Cold foods to soothe throat',
+      '💧 Stay well hydrated',
+      '😴 Get plenty of rest',
+      '💊 Antibiotics if bacterial'
+    ],
+    prevention: ['Good hygiene', 'Avoid infected people', 'Boost immunity', 'Gargle regularly'],
+    whenToSeeDoctor: 'Difficulty breathing, swallowing, or high fever'
+  },
+  chickenpox: {
+    description: 'Viral infection causing itchy rash',
+    causes: ['Varicella-zoster virus'],
+    remedies: [
+      '🌿 Neem leaves bath - boil leaves, add to bath water',
+      '🌿 Aloe vera gel on rashes',
+      '🍯 Honey on rashes for healing',
+      '🛁 Oatmeal bath for itching',
+      '🥩 Coconut water for hydration',
+      '🌿 Turmeric and sandalwood paste',
+      '🧴 Calamine lotion',
+      '🚫 Avoid scratching',
+      '😴 Rest and isolation',
+      '💊 Antihistamines for itching'
+    ],
+    prevention: ['Vaccination', 'Avoid infected persons', 'Good hygiene'],
+    whenToSeeDoctor: 'For infants, adults, or immunocompromised individuals'
+  },
+  measles: {
+    description: 'Contagious viral infection with rash',
+    causes: ['Measles virus - highly contagious'],
+    remedies: [
+      '🥩 Coconut water for hydration',
+      '🌿 Turmeric powder in milk',
+      '🌿 Neem leaves paste',
+      '🍯 Honey with warm water',
+      '🧄 Garlic with honey',
+      '💧 Plenty of fluids',
+      '😴 Complete bed rest',
+      '🌑 Dim lighting to protect eyes',
+      '🍊 Vitamin C rich foods',
+      '🏠 Isolation to prevent spread'
+    ],
+    prevention: ['MMR vaccination', 'Avoid infected persons', 'Boost immunity'],
+    whenToSeeDoctor: 'Immediately for proper care and monitoring'
+  },
+  mumps: {
+    description: 'Viral infection affecting salivary glands',
+    causes: ['Mumps virus'],
+    remedies: [
+      '♨️ Warm compress on swollen areas',
+      '🧂 Gargle with warm salt water',
+      '🌿 Turmeric paste externally on swelling',
+      '🌿 Ginger tea',
+      '🥤 Soft, liquid diet',
+      '💧 Plenty of fluids',
+      '😴 Bed rest',
+      '🚫 Avoid acidic foods',
+      '💊 Pain relievers as needed',
+      '🏠 Isolation'
+    ],
+    prevention: ['MMR vaccination', 'Avoid infected persons', 'Good hygiene'],
+    whenToSeeDoctor: 'For complications like testicular swelling or severe headache'
+  },
+  jaundice: {
+    description: 'Yellow discoloration of skin and eyes',
+    causes: ['Liver problems', 'Hepatitis', 'Bile duct obstruction'],
+    remedies: [
+      '🍋 Lemon water throughout the day',
+      '🥤 Sugarcane juice',
+      '🍅 Tomato juice in morning',
+      '🥕 Carrot and spinach juice',
+      '🌿 Turmeric water',
+      '🍃 Papaya leaf juice',
+      '🍌 Radish and radish leaves juice',
+      '🥗 Light, easily digestible food',
+      '💧 Stay well hydrated',
+      '😴 Adequate rest'
+    ],
+    prevention: ['Avoid contaminated food/water', 'Hepatitis vaccination', 'Limit alcohol', 'Hygiene'],
+    whenToSeeDoctor: 'Immediately for diagnosis and treatment'
+  },
+  hepatitis: {
+    description: 'Liver inflammation',
+    causes: ['Viral infection', 'Alcohol', 'Toxins', 'Autoimmune'],
+    remedies: [
+      '🌿 Turmeric milk daily',
+      '🍋 Lemon water',
+      '🌿 Milk thistle supplement',
+      '🌿 Amla juice',
+      '🥤 Sugarcane juice',
+      '🍵 Green tea',
+      '🥗 Light, nutritious diet',
+      '💧 Plenty of fluids',
+      '🚫 Avoid alcohol completely',
+      '💊 Follow prescribed treatment'
+    ],
+    prevention: ['Vaccination', 'Safe food/water', 'Avoid sharing needles', 'Limit alcohol'],
+    whenToSeeDoctor: 'Immediately for proper diagnosis and treatment'
+  },
+  pneumonia: {
+    description: 'Lung infection causing inflammation',
+    causes: ['Bacteria', 'Viruses', 'Fungi'],
+    remedies: [
+      '🧄 Garlic tea - natural antibiotic',
+      '🌿 Ginger tea with honey',
+      '🌿 Turmeric milk',
+      '🧂 Steam inhalation',
+      '🍯 Honey with warm water',
+      '🌿 Tulsi leaves tea',
+      '🥤 Warm fluids',
+      '😴 Complete rest',
+      '💧 Stay hydrated',
+      '💊 Antibiotics as prescribed'
+    ],
+    prevention: ['Vaccination', 'Good hygiene', 'Avoid smoking', 'Boost immunity'],
+    whenToSeeDoctor: 'Immediately - requires medical attention'
+  },
+  tuberculosis: {
+    description: 'Bacterial infection primarily affecting lungs',
+    causes: ['Mycobacterium tuberculosis'],
+    remedies: [
+      '🧄 Garlic daily - natural antibiotic',
+      '🍌 Banana with honey',
+      '🥛 Milk with turmeric and black pepper',
+      '🍊 Orange juice - vitamin C',
+      '🌿 Amla for immunity',
+      '🥗 Nutritious, protein-rich diet',
+      '☀️ Sunlight exposure',
+      '😴 Adequate rest',
+      '💊 Complete antibiotic course (6-9 months)',
+      '😷 Wear mask to prevent spread'
+    ],
+    prevention: ['BCG vaccination', 'Avoid infected persons', 'Good nutrition', 'Good ventilation'],
+    whenToSeeDoctor: 'Immediately - requires medical supervision'
+  },
+  malaria: {
+    description: 'Mosquito-borne parasitic infection',
+    causes: ['Plasmodium parasite via mosquito bite'],
+    remedies: [
+      '🌿 Tulsi leaves - 10-15 daily',
+      '🌿 Ginger tea',
+      '🌿 Cinnamon powder in water',
+      '🌿 Fenugreek seeds water',
+      '🍊 Citrus fruits for vitamin C',
+      '💧 Plenty of fluids',
+      '😴 Complete rest',
+      '💊 Anti-malarial medication',
+      '🧴 Continue using mosquito repellent',
+      '🩺 Regular monitoring'
+    ],
+    prevention: ['Mosquito nets', 'Repellents', 'Avoid stagnant water', 'Prophylactic medication'],
+    whenToSeeDoctor: 'Immediately if fever with chills - life-threatening'
+  },
+  dengue: {
+    description: 'Mosquito-borne viral infection',
+    causes: ['Dengue virus via Aedes mosquito'],
+    remedies: [
+      '🍃 Papaya leaf juice - increases platelet count',
+      '🥤 Pomegranate juice',
+      '🥩 Coconut water',
+      '🌿 Tulsi leaves tea',
+      '🍊 Vitamin C rich foods',
+      '💧 Plenty of fluids - prevent dehydration',
+      '🍲 Light, nutritious food',
+      '😴 Complete bed rest',
+      '🩺 Regular platelet monitoring',
+      '💊 Avoid aspirin and NSAIDs'
+    ],
+    prevention: ['Mosquito nets', 'Repellents', 'Remove stagnant water', 'Protective clothing'],
+    whenToSeeDoctor: 'Immediately - requires close monitoring'
+  },
 };
 
 const getRemedy = async (req, res) => {
@@ -292,12 +797,82 @@ const getRemedy = async (req, res) => {
     const { symptom } = req.body;
     if (!symptom) return res.status(400).json({ message: 'Symptom required' });
     
-    const lower = symptom.toLowerCase();
+    const lower = symptom.toLowerCase().trim();
     let match = null;
     let key = null;
     
-    for (const [k, v] of Object.entries(remedyDatabase)) {
-      if (lower.includes(k)) { match = v; key = k; break; }
+    // Symptom/disease keyword mappings for better matching
+    const keywordMap = {
+      'headache': ['headache', 'head pain', 'head ache'],
+      'fever': ['fever', 'high temperature', 'pyrexia'],
+      'cough': ['cough', 'coughing'],
+      'cold': ['cold', 'common cold', 'runny nose', 'nasal congestion'],
+      'stomach': ['stomach pain', 'stomach ache', 'abdominal pain', 'belly pain', 'tummy ache'],
+      'nausea': ['nausea', 'vomiting', 'feel sick', 'nauseous'],
+      'diarrhea': ['diarrhea', 'loose motion', 'loose stool', 'diarrhoea'],
+      'constipation': ['constipation', 'cant poop', 'difficulty passing stool'],
+      'backpain': ['back pain', 'backache', 'lower back pain'],
+      'insomnia': ['insomnia', 'cant sleep', 'sleep problem', 'sleeplessness'],
+      'anxiety': ['anxiety', 'anxious', 'panic', 'worried'],
+      'depression': ['depression', 'depressed', 'sad', 'hopeless'],
+      'diabetes': ['diabetes', 'high blood sugar', 'diabetic'],
+      'asthma': ['asthma', 'breathing problem', 'wheezing'],
+      'arthritis': ['arthritis', 'joint pain', 'joint ache'],
+      'migraine': ['migraine', 'severe headache'],
+      'allergies': ['allergy', 'allergies', 'allergic'],
+      'acne': ['acne', 'pimple', 'pimples', 'spots'],
+      'hypertension': ['hypertension', 'high blood pressure', 'bp high'],
+      'obesity': ['obesity', 'overweight', 'excess weight'],
+      'thyroid': ['thyroid', 'thyroid problem'],
+      'anemia': ['anemia', 'anaemia', 'low blood', 'iron deficiency'],
+      'gastritis': ['gastritis', 'stomach inflammation'],
+      'eczema': ['eczema', 'skin rash', 'itchy skin'],
+      'bronchitis': ['bronchitis', 'chest infection'],
+      'sinusitis': ['sinusitis', 'sinus infection', 'sinus pain'],
+      'uti': ['uti', 'urinary tract infection', 'urine infection', 'burning urination'],
+      'psoriasis': ['psoriasis', 'scaly skin'],
+      'gout': ['gout', 'uric acid'],
+      'kidneystone': ['kidney stone', 'renal stone', 'stone in kidney'],
+      'varicoseveins': ['varicose veins', 'swollen veins'],
+      'osteoporosis': ['osteoporosis', 'weak bones', 'brittle bones'],
+      'menopause': ['menopause', 'hot flashes', 'menstrual cessation'],
+      'pcos': ['pcos', 'pcod', 'polycystic ovary'],
+      'ibs': ['ibs', 'irritable bowel', 'irritable bowel syndrome'],
+      'hairloss': ['hair loss', 'hair fall', 'baldness', 'losing hair'],
+      'dandruff': ['dandruff', 'flaky scalp'],
+      'tonsillitis': ['tonsillitis', 'sore throat', 'throat infection'],
+      'chickenpox': ['chickenpox', 'chicken pox'],
+      'measles': ['measles'],
+      'mumps': ['mumps', 'swollen salivary glands'],
+      'jaundice': ['jaundice', 'yellow eyes', 'yellow skin'],
+      'hepatitis': ['hepatitis', 'liver infection'],
+      'pneumonia': ['pneumonia', 'lung infection'],
+      'tuberculosis': ['tuberculosis', 'tb', 'lung tb'],
+      'malaria': ['malaria', 'malaria fever'],
+      'dengue': ['dengue', 'dengue fever', 'breakbone fever']
+    };
+    
+    // Try to find a match using keyword mappings
+    for (const [diseaseKey, keywords] of Object.entries(keywordMap)) {
+      for (const keyword of keywords) {
+        if (lower.includes(keyword)) {
+          match = remedyDatabase[diseaseKey];
+          key = diseaseKey;
+          break;
+        }
+      }
+      if (match) break;
+    }
+    
+    // If no match found via keywords, try direct key matching
+    if (!match) {
+      for (const [k, v] of Object.entries(remedyDatabase)) {
+        if (lower.includes(k)) { 
+          match = v; 
+          key = k; 
+          break; 
+        }
+      }
     }
     
     let remedy = '';
@@ -305,11 +880,19 @@ const getRemedy = async (req, res) => {
       remedy = '**' + key.toUpperCase() + '**\n\n' + match.description + '\n\n';
       remedy += '**Common Causes:**\n' + match.causes.map((c,i) => (i+1) + '. ' + c).join('\n') + '\n\n';
       remedy += '**Remedies:**\n' + match.remedies.map((r,i) => (i+1) + '. ' + r).join('\n') + '\n\n';
-      remedy += '**Prevention:**\n' + match.prevention.map(p => ' ' + p).join('\n') + '\n\n';
+      remedy += '**Prevention:**\n' + match.prevention.map(p => '• ' + p).join('\n') + '\n\n';
       remedy += '**When to See a Doctor:** ' + match.whenToSeeDoctor + '\n\n';
-      remedy += ' **Disclaimer:** For educational purposes only. Consult a healthcare professional.';
+      remedy += '⚠️ **Disclaimer:** This information is for educational purposes only. Please consult a qualified healthcare professional for proper diagnosis and treatment.';
     } else {
-      remedy = 'I understand you are asking about "' + symptom + '". General advice: Rest, stay hydrated, eat well, get sleep, manage stress. Seek medical attention if symptoms are severe or persistent.';
+      remedy = 'I understand you\'re asking about "' + symptom + '".\n\n';
+      remedy += 'I couldn\'t find specific information about that condition in my database. Here\'s some general health advice:\n\n';
+      remedy += '• Get adequate rest\n';
+      remedy += '• Stay well hydrated (8-10 glasses of water daily)\n';
+      remedy += '• Eat a balanced, nutritious diet\n';
+      remedy += '• Get 7-8 hours of quality sleep\n';
+      remedy += '• Manage stress through meditation or yoga\n';
+      remedy += '• Maintain good hygiene\n\n';
+      remedy += '**⚠️ Important:** If your symptoms are severe, persistent, or worsening, please seek immediate medical attention from a qualified healthcare professional.';
     }
     
     res.json({ symptom, remedy });

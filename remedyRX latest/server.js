@@ -9,7 +9,6 @@ dotenv.config();
 const authRoutes = require('./routes/authRoutes');
 const doctorRoutes = require('./routes/doctorRoutes');
 const symptomRoutes = require('./routes/symptomRoutes');
-const aiRemedyRoutes = require('./routes/aiRemedyRoutes');
 
 const app = express();
 const PORT = process.env.PORT || 3002;
@@ -56,7 +55,6 @@ db.on('reconnected', () => {
 app.use('/api/auth', authRoutes);
 app.use('/api/doctors', doctorRoutes);
 app.use('/api/symptoms', symptomRoutes);
-app.use('/api/ai-remedy', aiRemedyRoutes);
 
 // Serve frontend
 app.get('/', (req, res) => {
